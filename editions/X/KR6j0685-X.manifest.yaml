@@ -1,0 +1,68 @@
+canonical_identifier: bkk:krp/KR6j0685/X/v1
+canonical_location: https://kanripo.org/bkk/KR6j0685/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楞嚴經懸鏡
+  identifiers:
+    krp: KR6j0685
+    cbeta: X12n0277
+    cbeta_old_id: X12n0277
+    authorityid: CA0001994
+    json_key: X0277
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X12/X12n0277.xml
+    old_id: X12n0277
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0685_000-X.yaml, hash: 'sha256:6a5d4ecfd36ab92b7e127e8261360f3847de2673d79427bfb0d0c51ac807c407'}
+  - {seq: 1, filename: KR6j0685_001-X.yaml, hash: 'sha256:bd512e232fbfc6376af1039ef0c87d0fb7d50db3d5799b7a787beec0c1db5206'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0685_000-X.markers.yaml, hash: 'sha256:954b8a498103c938a2f106e4bcc945b3add3c2a00a7b28e62a406f7fd4cb14e1'}
+  - {seq: 1, role: markers, filename: assets/KR6j0685_001-X.markers.yaml, hash: 'sha256:892f27f072f8405ec7321228326375c895b4d49d0d3781564e19ffb972572f20'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6j0685_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 277-A 首楞嚴經懸鏡序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6j0685_X_000-mulu-2
+    span:
+    - front
+    - 922
+    - 922
+  label: No. 277-B 首楞嚴經懸鏡序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6j0685_X_000-mulu-3
+    span:
+    - front
+    - 1250
+    - 1250
+  label: 首楞嚴經懸鏡
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0685_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 6841
+  label: 首楞嚴經懸鏡
+  type: juan
+  level: 1
+hash: sha256:fb798a3921203170617ce300cea82876347d17c53eadfd758e824d379c793f66
