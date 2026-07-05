@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6j0685_000.yaml, hash: 'sha256:32c12b62b041c032b44d876b379aefe3987663944d08dd7198d91a2da259a92d'}
-  - {seq: 1, filename: KR6j0685_001.yaml, hash: 'sha256:b48e3348402ef1d8b86e4bf08efa3074b13a4f9e5ea509d61884be3fdf841f1e'}
+  - {seq: 0, filename: KR6j0685_000.yaml, hash: 'sha256:6a5d4ecfd36ab92b7e127e8261360f3847de2673d79427bfb0d0c51ac807c407'}
+  - {seq: 1, filename: KR6j0685_001.yaml, hash: 'sha256:bd512e232fbfc6376af1039ef0c87d0fb7d50db3d5799b7a787beec0c1db5206'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0685_000.markers.yaml, hash: 'sha256:e147dce5eaba00081ad14f85a74ed2093a366ee4d1c424ad4972e8e92c7d9f5e'}
-  - {seq: 1, role: markers, filename: assets/KR6j0685_001.markers.yaml, hash: 'sha256:06c42ce3d56c7ca963b40a8a2d2089db4ef464ab1b2d85358d1c3038e2388a62'}
+  - {seq: 0, role: markers, filename: assets/KR6j0685_000.markers.yaml, hash: 'sha256:2f0516cebe51ee2a32476d8a8a297b2c5851b62c8145628d962910f5ccb0fcf6'}
+  - {seq: 1, role: markers, filename: assets/KR6j0685_001.markers.yaml, hash: 'sha256:6af879c09f9a864d0e12f39f846c39e092a32a26536371ceaa71bf05da290ef7'}
 table_of_contents:
 - ref:
     seq: 0
@@ -67,7 +67,4 @@ table_of_contents:
   label: 首楞嚴經懸鏡
   type: juan
   level: 1
-hash: sha256:93fbe6cd27ed0c526348e92a610df782fc4a223ee79a4b21c63805ec7ada149b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:edd4c6f78fe17b66aabd07b353e16a6573045e03d00e305d29e5d213a5fad3b5
