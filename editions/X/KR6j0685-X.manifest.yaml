@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6j0685_000-X.yaml, hash: 'sha256:6a5d4ecfd36ab92b7e127e8261360f3847de2673d79427bfb0d0c51ac807c407'}
+  - {seq: 0, filename: KR6j0685_000-X.yaml, hash: 'sha256:10d1d3e1a30ba10b7ec1b3ee1b6ccde6a11d8aaac0b9a23746a238a1f1cae445'}
   - {seq: 1, filename: KR6j0685_001-X.yaml, hash: 'sha256:bd512e232fbfc6376af1039ef0c87d0fb7d50db3d5799b7a787beec0c1db5206'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0685_000-X.markers.yaml, hash: 'sha256:954b8a498103c938a2f106e4bcc945b3add3c2a00a7b28e62a406f7fd4cb14e1'}
+  - {seq: 0, role: markers, filename: assets/KR6j0685_000-X.markers.yaml, hash: 'sha256:76cf56c421459314fe1cd616343990f5ac44a08d13ed59c5a34ffdf30e6b0e9e'}
   - {seq: 1, role: markers, filename: assets/KR6j0685_001-X.markers.yaml, hash: 'sha256:892f27f072f8405ec7321228326375c895b4d49d0d3781564e19ffb972572f20'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6j0685_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 277-A 首楞嚴經懸鏡序
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0685_X_000-mulu-2
     span:
-    - front
+    - body
     - 922
     - 922
   label: No. 277-B 首楞嚴經懸鏡序
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0685_X_000-mulu-3
     span:
-    - front
+    - body
     - 1250
     - 1250
   label: 首楞嚴經懸鏡
@@ -65,4 +65,4 @@ table_of_contents:
   label: 首楞嚴經懸鏡
   type: juan
   level: 1
-hash: sha256:fb798a3921203170617ce300cea82876347d17c53eadfd758e824d379c793f66
+hash: sha256:247b9981f5018b14613151c6a30c3147b3808f21e834ebe1253ca9a4d43208c7
